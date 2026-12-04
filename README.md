@@ -17,7 +17,7 @@
 
 ### Sobre mim
 
-Estudante do **6º período de Ciência da Computação (FAESA)** com base prática construída na interseção entre **operações de TI, automação e análise de dados**.
+Graduando em **Ciência da Computação na FAESA (2024 – 2027)** com base prática construída na interseção entre **operações de TI, automação e análise de dados**.
 
 Minha trajetória começou integrando sistemas corporativos e estruturando fluxos de dados (FINDES) e evoluiu para o monitoramento de ambientes críticos, criação de dashboards operacionais e automação de relatórios (Vale). Hoje, direciono essa bagagem técnica para **Business Intelligence e Análise de Dados** — transformando dados dispersos e rotinas manuais em modelos estruturados e indicadores claros para tomada de decisão.
 
@@ -25,13 +25,12 @@ Minha trajetória começou integrando sistemas corporativos e estruturando fluxo
 
 ### Como eu trabalho com dados (Stack por Camada)
 
-| Camada | Ferramentas & Foco |
-| :--- | :--- |
-| **Coleta, ETL & Automação** | ![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=38bdf8) ![Pandas](https://img.shields.io/badge/Pandas-1e293b?style=flat-square&logo=pandas&logoColor=f8fafc) ![PowerShell](https://img.shields.io/badge/PowerShell-1e293b?style=flat-square&logo=powershell&logoColor=38bdf8) `gspread` · `Faker` · `Power Query` |
-| **Banco & Modelagem** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logo=postgresql&logoColor=38bdf8) `CTEs` · `Window Functions` · `Views` · `Star Schema` |
-| **BI & Visualização** | ![Power BI](https://img.shields.io/badge/Power_BI-1e293b?style=flat-square&logo=powerbi&logoColor=facc15) ![Grafana](https://img.shields.io/badge/Grafana-1e293b?style=flat-square&logo=grafana&logoColor=fb923c) `DAX` · `Excel` · `Design de Dashboards` |
-| **Ambiente & Versionamento** | ![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=f87171) ![Linux](https://img.shields.io/badge/Linux-1e293b?style=flat-square&logo=linux&logoColor=f8fafc) `GitHub` · `Zabbix` |
-
+| Camada | Ferramentas | Foco Técnico |
+| :--- | :--- | :--- |
+| **Coleta, ETL & Automação** | ![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-1e293b?style=flat-square&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-1e293b?style=flat-square&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-1e293b?style=flat-square&logoColor=white) | Limpeza de dados, automação de rotinas, `gspread`, `Faker` |
+| **Banco & Modelagem** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1e293b?style=flat-square&logoColor=white) | CTEs, Window Functions, Views, Modelagem Star Schema |
+| **BI & Visualização** | ![Power BI](https://img.shields.io/badge/Power_BI-1e293b?style=flat-square&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-1e293b?style=flat-square&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-1e293b?style=flat-square&logoColor=white) | DAX, KPIs executivos, design de dashboards, análise de performance |
+| **Ambiente & Monitoramento** | ![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-1e293b?style=flat-square&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-1e293b?style=flat-square&logoColor=white) ![Zabbix](https://img.shields.io/badge/Zabbix-1e293b?style=flat-square&logoColor=white) | Versionamento, ambientes Linux, telemetria e observabilidade |
 ---
 
 ### Projetos em Destaque
