@@ -34,13 +34,16 @@ Minha trajetória começou integrando sistemas corporativos e estruturando fluxo
 
 | Projeto | Contexto & Problema Resolvido | Arquitetura / Stack |
 | :--- | :--- | :--- |
+| **[WiseNet AI — Projeto Integrador IV](https://github.com/BernardoAbner/Projeto-Integrador4)** | Plataforma de observabilidade e diagnóstico assistido por IA para redes Cisco IOS + Zabbix: conecta direto no Zabbix, traduz triggers para linguagem operacional e usa o modelo de ML do Projeto Integrador III. Deploy público no Render. | `Zabbix API` → `Python` → `ML` → `API de LLM`<br><sub>Groq · Gemini · OpenAI · OpenRouter · Tool Calling · JSON estruturado</sub> |
+| **[Plug-in Grafana](https://github.com/BernardoAbner/Plug-in-grafana)** | Plug-ins personalizados de Grafana que venho desenvolvendo para visualização de observabilidade de rede. | `TypeScript` → `Grafana`<br><sub>Dashboards · Observabilidade</sub> |
+| **[Anomalias em Redes Industriais — Projeto Integrador III](https://github.com/BernardoAbner/Projeto-Integrador3-ML)** | ML supervisionado para prever sobrecarga e anomalias em redes industriais a partir de métricas SNMP, com EDA, pré-processamento e avaliação por matriz de confusão/ROC. | `SNMP` → `Python` → `ML`<br><sub>Pandas · scikit-learn · StandardScaler</sub> |
+| **[Agente RAG Local](https://github.com/BernardoAbner/Agente_eventos)** | Agente de IA local e offline para consultar base de conhecimento corporativa (PDF/DOCX/TXT/CSV) com privacidade total dos documentos. | `Ollama` → `Embeddings` → `LanceDB`<br><sub>Phi-3 · sentence-transformers · RAG</sub> |
 | **NutriOnco Analytics** | Solução analítica derivada de aplicativo de triagem oncológica apresentado no **III CONPEI**. Foco em indicadores de risco nutricional e perfil clínico com base sintética em conformidade com a **LGPD**. | `Python` → `PostgreSQL` → `Power BI`<br><sub>Pandas · Faker · Views · Star Schema · DAX</sub> |
 | **Pipeline de Dados de Rotina** | Automação de coleta e estruturação de métricas comportamentais diárias para análise de consistência, eliminando tratamento manual de planilhas. | `Google Sheets API` → `Python` → `JSON`<br><sub>gspread · Pandas · DataFrames</sub> |
-| **Anomalias em Redes Industriais** | Prova de conceito para detecção de sobrecarga e comportamento anômalo em switches industriais a partir de telemetria SNMP. | `SNMP` → `Python` → `ML`<br><sub>Pandas · scikit-learn</sub> |
 
 ---
 
 ### Foco Atual
 
-- **Construindo:** Pipeline analítico completo e dashboard executivo do projeto **NutriOnco** (PostgreSQL + Power BI).
+- **Construindo:** Evolução do **WiseNet AI** (observabilidade + ML + API de LLM) e pipeline analítico do projeto **NutriOnco** (PostgreSQL + Power BI).
 - **Aprofundando:** Modelagem dimensional (Star Schema), medidas avançadas em DAX e resolução contínua de SQL analítico (PostgreSQL / DataLemur).
